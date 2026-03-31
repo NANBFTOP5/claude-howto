@@ -3,8 +3,8 @@
   <img alt="Claude How To" src="resources/logos/claude-howto-logo.svg">
 </picture>
 
-[![GitHub Stars](https://img.shields.io/github/stars/luongnv89/claude-howto?style=flat&color=gold)](https://github.com/luongnv89/claude-howto/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/luongnv89/claude-howto?style=flat)](https://github.com/luongnv89/claude-howto/network/members)
+[![GitHub Stars](https://img.shields.io/github/stars/NANBFTOP5/claude-howto?style=flat&color=gold)](https://github.com/NANBFTOP5/claude-howto/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/NANBFTOP5/claude-howto?style=flat)](https://github.com/NANBFTOP5/claude-howto/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-2.2.0-brightgreen)](CHANGELOG.md)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-2.1+-purple)](https://code.claude.com)
@@ -90,14 +90,11 @@ Run `/lesson-quiz [topic]` after each module. The quiz pinpoints what you missed
 
 ---
 
-## Trusted by 5,900+ Developers
+## Community
 
-- **5,900+ GitHub stars** from developers who use Claude Code daily
-- **690+ forks** — teams adapting this guide for their own workflows
 - **Actively maintained** — synced with every Claude Code release (latest: v2.2.0, March 2026)
 - **Community-driven** — contributions from developers who share their real-world configurations
-
-[![Star History Chart](https://api.star-history.com/svg?repos=luongnv89/claude-howto&type=Date)](https://star-history.com/#luongnv89/claude-howto&Date)
+- Based on the excellent work by [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto)
 
 ---
 
@@ -134,21 +131,21 @@ Take the self-assessment or pick your level:
 
 ```bash
 # 1. Clone the guide
-git clone https://github.com/luongnv89/claude-howto.git
+git clone https://github.com/NANBFTOP5/claude-howto.git
 cd claude-howto
 
 # 2. Copy your first slash command
-mkdir -p /path/to/your-project/.claude/commands
-cp 01-slash-commands/optimize.md /path/to/your-project/.claude/commands/
+mkdir -p .claude/commands
+cp 01-slash-commands/optimize.md .claude/commands/
 
 # 3. Try it — in Claude Code, type:
 # /optimize
 
 # 4. Ready for more? Set up project memory:
-cp 02-memory/project-CLAUDE.md /path/to/your-project/CLAUDE.md
+cp 02-memory/project-CLAUDE.md ./CLAUDE.md
 
 # 5. Install a skill:
-cp -r 03-skills/code-review ~/.claude/skills/
+cp -r 03-skills/code-review .claude/skills/
 ```
 
 Want the full setup? Here's the **1-hour essential setup**:
@@ -236,7 +233,7 @@ MIT licensed. Free forever. Clone it, fork it, make it yours.
 | **Checkpoints** | Session snapshots & rewind | [08-checkpoints/](08-checkpoints/) |
 | **Advanced Features** | Planning, thinking, background tasks | [09-advanced-features/](09-advanced-features/) |
 | **CLI Reference** | Commands, flags, and options | [10-cli/](10-cli/) |
-| **Blog Posts** | Real-world usage examples | [Blog Posts](https://medium.com/@luongnv89) |
+| **Blog Posts** | Real-world usage examples | [Blog Posts (by luongnv89)](https://medium.com/@luongnv89) |
 
 </details>
 
@@ -822,7 +819,7 @@ Found an issue or want to contribute an example? We'd love your help!
 
 If you discover a security vulnerability, please report it responsibly:
 
-1. **Use GitHub Private Vulnerability Reporting**: https://github.com/luongnv89/claude-howto/security/advisories
+1. **Use GitHub Private Vulnerability Reporting**: https://github.com/NANBFTOP5/claude-howto/security/advisories
 2. **Or read** [.github/SECURITY_REPORTING.md](.github/SECURITY_REPORTING.md) for detailed instructions
 3. **Do NOT** open a public issue for security vulnerabilities
 
@@ -852,15 +849,6 @@ Quick start:
 ## Contributing
 
 We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details on how to get started.
-
-## Contributors
-
-Thanks to everyone who has contributed to this project!
-
-| Contributor | PRs |
-|-------------|-----|
-| [wjhrdy](https://github.com/wjhrdy) | [#1 - add a tool to create an epub](https://github.com/luongnv89/claude-howto/pull/1) |
-| [VikalpP](https://github.com/VikalpP) | [#7 - fix(docs): Use tilde fences for nested code blocks in concepts guide](https://github.com/luongnv89/claude-howto/pull/7) |
 
 ---
 
